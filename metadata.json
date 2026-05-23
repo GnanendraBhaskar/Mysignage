@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Corporate Sign Industries",
+  "description": "Premium corporate signage solutions, LED displays, wayfinding systems, and architectural signage designed for modern commercial environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
